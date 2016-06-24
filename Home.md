@@ -6,4 +6,5 @@ https://en.wikipedia.org/wiki/YIQ
 
 Here's an animation of what it does. Pretty simple!
 
-![](https://www.dropbox.com/s/9bbl1961x0bb257/TextContrast.gif?raw=1)
+
+![](https://www.dropbox.com/s/9bbl1961x0bb257/TextContrast.gif)
